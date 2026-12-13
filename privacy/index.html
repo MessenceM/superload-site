@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Superload privacy policy</title>
+  <link rel="canonical" href="https://superload.fitness/privacy/">
+  <link rel="alternate" hreflang="en" href="https://superload.fitness/privacy/">
+  <link rel="alternate" hreflang="fr" href="https://superload.fitness/fr/privacy/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">Superload</a>
+    <a class="lang" href="/fr/privacy/" hreflang="fr" lang="fr">Français</a>
+  </header>
+  <main>
+<h1>Superload privacy policy</h1>
+<p>Last updated: 13 December 2026. This policy covers the Superload app for iPhone during its closed beta, and the website <a href="https://superload.fitness">superload.fitness</a>.</p>
+<h2>1. Who we are</h2>
+<p>Superload is published by Matis Messence, 8 allée du pressoir, 77400 Saint-Thibault-des-Vignes, France (&quot;we&quot;). We decide how your data is used (we are the &quot;controller&quot; under the GDPR). For anything about your data, write to <a href="mailto:support@superload.fitness">support@superload.fitness</a>.</p>
+<h2>2. The short version</h2>
+<ul>
+<li>Your workouts, templates, programs, body measurements and settings live on your phone first. The app works fully offline, without an account.</li>
+<li>If you create an account and leave &quot;Back up to my account&quot; on, a copy is stored on our servers in Frankfurt, Germany, so you can restore it on a new phone.</li>
+<li>If you use the AI coach and accept its consent screen, your messages and the training data the coach looks up are sent to Anthropic, which runs the AI.</li>
+<li>Anonymous usage counts and crash reports are on by default. You can turn each off in Settings → Privacy &amp; data.</li>
+<li>You can export all your data and delete your account in the app.</li>
+<li>We do not sell your data, show no ads and do not track you across other apps or websites. The app contains no advertising or tracking SDK.</li>
+</ul>
+<h2>3. What we collect and why</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">Where it is kept</th><th scope="col">Why</th><th scope="col">Legal basis (GDPR art. 6)</th></tr></thead>
+<tbody>
+<tr><td data-label="Data"><strong>Training data</strong>: exercises you create, templates and folders, programs and goals, workouts (sets, weights, reps, notes, timing, effort), body measurements, weekly check-ins (sleep, soreness, energy, stress), coach memory notes, and your settings</td><td data-label="Where it is kept">On your phone. Copied to our server only when you have an account and backup is on</td><td data-label="Why">Provide the app; back up and sync your devices</td><td data-label="Legal basis (GDPR art. 6)">Contract (the service you asked for)</td></tr>
+<tr><td data-label="Data"><strong>Account data</strong>: email address (sign-in by email code) or your Sign in with Apple identifier and the email Apple gives us, your name if Apple shares it, and an account ID</td><td data-label="Where it is kept">Our server (Supabase authentication). The name is also kept in your settings</td><td data-label="Why">Sign you in and keep your backup under your account</td><td data-label="Legal basis (GDPR art. 6)">Contract</td></tr>
+<tr><td data-label="Data"><strong>Sign in with Apple token</strong>: an encrypted token Apple gives us when you sign in with Apple</td><td data-label="Where it is kept">Our server, readable only by our backend</td><td data-label="Why">Revoke your Apple sign-in when you delete your account, as Apple requires</td><td data-label="Legal basis (GDPR art. 6)">Legal obligation and contract</td></tr>
+<tr><td data-label="Data"><strong>Coach conversations</strong></td><td data-label="Where it is kept">On your phone only (never synced). Each message is sent to Anthropic when you chat (section 5)</td><td data-label="Why">Answer your coaching questions</td><td data-label="Legal basis (GDPR art. 6)">Consent (the coach consent screen; withdraw it in Settings → Privacy &amp; data)</td></tr>
+<tr><td data-label="Data"><strong>Shared coach chats</strong> (beta, only if you turn on &quot;Share my coach chats&quot;): each message and reply, the training data the coach looked up for it, the model used and a random chat ID</td><td data-label="Where it is kept">Our server</td><td data-label="Why">Test and improve the coach (find wrong answers, build test questions)</td><td data-label="Legal basis (GDPR art. 6)">Explicit consent (a separate choice, off by default; turning it off deletes what was shared)</td></tr>
+<tr><td data-label="Data"><strong>Reply ratings</strong>: thumbs up or down on a coach reply and an optional reason from a fixed list. No text</td><td data-label="Where it is kept">Our server</td><td data-label="Why">Measure and improve the coach</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest (improving the service)</td></tr>
+<tr><td data-label="Data"><strong>Coach usage counters</strong>: coach messages and tokens used per day, your plan, and technical records per reply (reply ID, number of steps, token counts, a fingerprint of the last reply)</td><td data-label="Where it is kept">Our server</td><td data-label="Why">Apply usage limits, keep costs under control, prevent abuse</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest (fair use and cost control)</td></tr>
+<tr><td data-label="Data"><strong>Usage analytics</strong>: a random install ID that is not linked to your account, event names such as &quot;app opened&quot; or &quot;workout finished&quot;, small non-personal details, timestamps, and how long the app took to start</td><td data-label="Where it is kept">On your phone, then uploaded to our server</td><td data-label="Why">Understand which features are used, whether people come back, and whether the app starts quickly</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest, with an opt-out switch (anonymous audience measurement)</td></tr>
+<tr><td data-label="Data"><strong>Crash and error reports</strong> (Sentry): scrubbed error text and stack trace, app version, iOS version, device model, other technical diagnostics, and your account ID when you are signed in</td><td data-label="Where it is kept">Sentry (section 6)</td><td data-label="Why">Find and fix crashes, and see how many people a bug affects</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest, with an opt-out switch</td></tr>
+<tr><td data-label="Data"><strong>Feedback</strong> (Settings → Send feedback / report a problem): your message (up to 4,000 characters), an optional screenshot you choose, and, if you leave &quot;Include diagnostics&quot; on, app version and build, iOS version, device model, database version, row counts and the last 50 short, scrubbed error messages. No workout content. Linked to your account</td><td data-label="Where it is kept">Queued on your phone until you are signed in, then stored on our server. Only we can read it</td><td data-label="Why">Handle your report and fix problems</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest. Diagnostics and the screenshot are optional</td></tr>
+<tr><td data-label="Data"><strong>Support emails</strong> you send us</td><td data-label="Where it is kept">Our mailbox</td><td data-label="Why">Answer you</td><td data-label="Legal basis (GDPR art. 6)">Legitimate interest</td></tr>
+<tr><td data-label="Data"><strong>Voice dictation</strong> (the microphone button)</td><td data-label="Where it is kept">Apple. Audio is processed on your iPhone when possible, otherwise by Apple. We never receive or store audio, only the text you then send</td><td data-label="Why">Dictate messages to the coach</td><td data-label="Legal basis (GDPR art. 6)">Consent (the iOS microphone and speech recognition permissions)</td></tr>
+</tbody></table></div>
+<p>What this means in practice:</p>
+<ul>
+<li><strong>Analytics</strong> never contain your name, email, workout content or weights. Our server only accepts event names from a fixed list and small details (1 KB at most). They are sent with a random install ID and without your account, so we cannot tell which person an install belongs to.</li>
+<li><strong>Crash reports</strong> are cleaned on your phone before they are sent: emails, tokens, record IDs and user names in file paths are removed, messages are shortened, and screenshots, screen layouts and session recordings are never collected. The only identifier attached is your account ID, never your name or email.</li>
+<li><strong>Your name and email are never sent to Anthropic.</strong></li>
+<li><strong>Strava</strong>: the Strava connection is switched off during the beta and no Strava data is collected. We will update this policy before it is switched on.</li>
+<li><strong>Progress photos</strong> stay on your phone. They are never uploaded, synced or exported.</li>
+<li><strong>Apple Health</strong> is not used.</li>
+</ul>
+<h2>4. Where your data is stored</h2>
+<p>Our backend runs on Supabase, in its Frankfurt, Germany region (AWS eu-central-1). With an account and backup on, it holds a copy of your training data, your account record, your coach plan and usage counters, and the anonymous analytics rows. Row-level security limits every row to its own account; analytics and feedback can only be read by us. Data is encrypted in transit and at rest. On your phone, your sign-in session is stored encrypted, with its key in the iOS Keychain.</p>
+<h2>5. The AI coach and Anthropic</h2>
+<p>When you send a message to the coach, the app sends it to our coach service (a Supabase function in the EU), which forwards it to Anthropic's API:</p>
+<ul>
+<li>the conversation so far (your messages and the coach's replies and notes);</li>
+<li>the training data the coach looks up on your phone to answer: workouts and sets, templates, programs, goals, your profile answers (for example goals, experience, equipment), coach memory notes, check-ins and exercise names;</li>
+<li>the date, your language and your units.</li>
+</ul>
+<p>Your name, email and account ID are not part of what is sent to Anthropic. Our service checks your sign-in only to apply your usage limits. We do not keep your conversations on our server unless you choose to share them (below); they stay on your phone, where you can delete them.</p>
+<p>Anthropic processes this content only to produce the reply, as our processor. Under its commercial terms it does not use it to train its models, and it deletes it within 30 days, except where it must keep it longer to enforce its usage policy or to meet a legal obligation. Anthropic processes data in the United States (see section 7).</p>
+<p><strong>Sharing your chats during the beta (optional).</strong> The coach consent screen, and later Settings → Privacy &amp; data, has a separate choice, off by default: &quot;Share my coach chats&quot;. When it is on, our coach service keeps a copy of what it sends to Anthropic and of each reply, with the model used and a random chat ID. Only the Superload team reads them, through a private export in which your account ID is replaced by a code, to test and improve the coach. They are never used for advertising, never sold and never added to analytics. Turning the choice off, or withdrawing coach consent, deletes everything you shared from our server at once.</p>
+<p>The coach gives general fitness information, not medical advice (see our <a href="/health/">health disclaimer</a>). The coach may remember notes you give it, for example an injury, and send them with later messages. You can view, edit and delete these notes under Coach → &quot;What the coach knows&quot;. Because such notes can be health data, a special category under the GDPR, we ask for your explicit consent on the coach consent screen before the coach is used.</p>
+<h2>6. Who else handles your data</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Provider</th><th scope="col">What it does</th><th scope="col">Data</th><th scope="col">Location and safeguards</th></tr></thead>
+<tbody>
+<tr><td data-label="Provider">Supabase</td><td data-label="What it does">Hosting, database, sign-in, backend functions</td><td data-label="Data">Account, backup copy, coach counters, shared chats, ratings, feedback, analytics rows</td><td data-label="Location and safeguards">Frankfurt, Germany. Supabase's data processing agreement</td></tr>
+<tr><td data-label="Provider">Anthropic</td><td data-label="What it does">AI model for the coach</td><td data-label="Data">Coach content (section 5)</td><td data-label="Location and safeguards">United States. Anthropic's data processing agreement with the EU standard contractual clauses</td></tr>
+<tr><td data-label="Provider">Sentry</td><td data-label="What it does">Crash and error reports</td><td data-label="Data">Scrubbed error reports, technical diagnostics, account ID</td><td data-label="Location and safeguards">EU data region (Frankfurt, Germany). Sentry's data processing agreement with the standard contractual clauses</td></tr>
+<tr><td data-label="Provider">Resend</td><td data-label="What it does">Sends your sign-in codes by email</td><td data-label="Data">Your email address and the code</td><td data-label="Location and safeguards">United States. Resend's data processing agreement with the standard contractual clauses</td></tr>
+<tr><td data-label="Provider">Apple</td><td data-label="What it does">Sign in with Apple, beta distribution through TestFlight, dictation when not done on your phone</td><td data-label="Data">Your Apple identifier and email (or Apple's relay address); TestFlight tester details</td><td data-label="Location and safeguards">Apple's own privacy policy</td></tr>
+</tbody></table></div>
+<p>We do not sell personal data or share it with advertisers or data brokers.</p>
+<h2>7. Transfers outside the EU</h2>
+<p>Anthropic and Resend process data in the United States. These transfers are covered by the European Commission's standard contractual clauses in each provider's data processing agreement and, where the provider is certified, by the EU-U.S. Data Privacy Framework. You can avoid the transfer to Anthropic by not using the coach.</p>
+<h2>8. How long we keep data</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">How long</th></tr></thead>
+<tbody>
+<tr><td data-label="Data">Training data and account</td><td data-label="How long">Until you delete your account. Items you delete in the app are removed from your devices; the server keeps a small deletion marker so your other devices learn about the deletion, until you delete your account</td></tr>
+<tr><td data-label="Data">Account deletion</td><td data-label="How long">Settings → Account → Delete account deletes your account and every server copy of your data straight away: training data, coach counters, ratings, shared chats and feedback. Data on your phone stays until you remove the app</td></tr>
+<tr><td data-label="Data">Sign in with Apple token</td><td data-label="How long">Deleted when your account is deleted, once Apple has confirmed the revocation</td></tr>
+<tr><td data-label="Data">Coach conversations</td><td data-label="How long">On your phone until you delete them</td></tr>
+<tr><td data-label="Data">Shared coach chats</td><td data-label="How long">Until you turn sharing off or delete your account, and at most 6 months after the beta ends</td></tr>
+<tr><td data-label="Data">Reply ratings and coach usage counters</td><td data-label="How long">Until you delete your account. Ratings stay if you turn chat sharing off, as they hold no text</td></tr>
+<tr><td data-label="Data">Usage analytics</td><td data-label="How long">13 months after they reach our server, then deleted. They cannot be linked to you, so they are not removed when you delete your account. If you turn analytics off, events not yet sent are discarded and nothing more is sent</td></tr>
+<tr><td data-label="Data">Crash reports</td><td data-label="How long">Up to 90 days at Sentry, then deleted automatically</td></tr>
+<tr><td data-label="Data">Feedback</td><td data-label="How long">12 months after you send it, or sooner if you delete your account</td></tr>
+<tr><td data-label="Data">Support emails</td><td data-label="How long">As long as needed to answer you, and at most 3 years after our last exchange</td></tr>
+</tbody></table></div>
+<h2>9. Your rights</h2>
+<p>Under the GDPR you can ask to access, correct, delete, restrict or port your data, object to processing based on legitimate interest, and withdraw your consent at any time (this does not affect what happened before).</p>
+<ul>
+<li><strong>Access and portability</strong>: Settings → Privacy &amp; data → Export my data gives you a file with everything that syncs; Export workouts (CSV) gives your workouts.</li>
+<li><strong>Deletion</strong>: Settings → Account → Delete account, or write to us.</li>
+<li><strong>Withdraw coach consent, stop sharing chats, turn off analytics or crash reports</strong>: Settings → Privacy &amp; data.</li>
+<li><strong>Stop backup</strong>: Settings → Privacy &amp; data (this stops uploads; delete your account to remove the existing copy).</li>
+<li>Anonymous analytics cannot be traced back to you, so we cannot find or delete &quot;your&quot; analytics rows.</li>
+</ul>
+<p>For any request, write to <a href="mailto:support@superload.fitness">support@superload.fitness</a>. We answer within one month. You can also complain to a data protection authority, in France the CNIL (www.cnil.fr), or the authority of the EU country where you live.</p>
+<h2>10. Children</h2>
+<p>Superload is not meant for anyone under 16. We do not knowingly collect data from children. If you think a child has given us data, write to us and we will delete it.</p>
+<h2>11. Security</h2>
+<p>We use row-level security on your data, restrict administrative keys to our backend, store your sign-in session encrypted on the phone, scrub crash reports before they leave it, and limit the size and rate of writes to our server. No system is perfectly secure. If a breach puts your data at risk, we will tell you and the authority as the law requires.</p>
+<h2>12. Changes</h2>
+<p>When this policy changes, we update this page and its date. For important changes we will also tell you in the app or by email before they apply.</p>
+<h2>13. Contact</h2>
+<p>Matis Messence, 8 allée du pressoir, 77400 Saint-Thibault-des-Vignes, France. Email: <a href="mailto:support@superload.fitness">support@superload.fitness</a>.</p>
+  </main>
+  <footer>
+    <nav>
+      <a href="/privacy/" aria-current="page">Privacy</a>
+      <a href="/terms/">Beta terms</a>
+      <a href="/health/">Health</a>
+      <a href="/legal/">Legal notice</a>
+    </nav>
+  </footer>
+</body>
+</html>
