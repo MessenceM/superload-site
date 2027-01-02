@@ -1,0 +1,11 @@
+/* Loaded only without JavaScript: every scene is laid out flat, in its finished state. */
+[data-sc-in], [data-sc-stagger] > * { opacity: 1; transform: none; }
+.sc-stage { height: auto; min-height: 100svh; }
+.hero { position: relative; min-height: 100svh; } .peak { position: relative; height: 100svh; } .peak__s:not(.peak__s--3) { display: none; }
+.peak__s--3, .chart li { --t: 1; } .goal, .peak__note { opacity: 1; }
+.coach { --swap: 1; } .talk--0 { opacity: 1; transform: none; } .talk--1 { opacity: 1; grid-area: 2 / 1; margin-top: 2rem; }
+.close .ring__lap { opacity: 1; } .dial__name { display: none; }
+@media (max-width: 860px) {
+  .coach { height: auto !important; } .coach__in { padding: 6rem var(--sc-gutter) 3rem; } .coach__l, .plan { position: static; transform: none; } .coach h2 { opacity: 1; } .plan { margin-top: 2rem; }
+  .plan__days { height: auto; } .day { position: relative; transform: none; } .plan li { opacity: 1; }
+}
